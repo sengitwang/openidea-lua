@@ -1,0 +1,29 @@
+id = "sengitwang.lua"
+name = "Lua"
+version = "0.1.0"
+description = "Editor support for the Lua language: .lua file detection, syntax highlighting for keywords, strings (including long brackets), numbers, comments and calls, structure view and folding of blocks, completion of keywords, standard-library members and declared locals, hover documentation, Go to Declaration for local functions and variables, occurrence highlighting, block diagnostics (unclosed/extra end, unbalanced brackets) with quick fixes, and Ctrl+W selection ranges. No language server needed."
+authors = ["sengitwang"]
+license = "MIT"
+homepage = "https://github.com/sengitwang/openidea-lua"
+change-notes = """0.1.0: file type, syntax highlighting, structure view, folding, completion (keywords, stdlib members, declared locals), hover docs, Go to Declaration, occurrence highlighting, block diagnostics with quick fixes and selection ranges."""
+categories = ["languages"]
+icon = "icon.svg"
+engines.openidea = "^1.14"
+wasm = "dist/plugin.wasm"
+activation = ["on-language:lua"]
+
+[capabilities]
+required = []
+optional = []
+
+[[contributes.providers]]
+kinds = ["completion", "hover", "definition", "document-highlights", "diagnostics", "code-actions", "selection-ranges"]
+languages = ["lua"]
+
+[[contributes.languages]]
+path = "languages/lua.toml"
+
+[[contributes.fileIcons]]
+id = "lua"
+patterns = ["*.lua"]
+icon = "icon.svg"

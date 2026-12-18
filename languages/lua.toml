@@ -1,0 +1,6 @@
+id = "lua"
+name = "Lua"
+extensions = ["lua"]
+line-comment = "--"
+block-comment = ["--[[", "]]"]
+indent = { tab-size = 4, insert-spaces = true }
